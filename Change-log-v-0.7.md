@@ -97,3 +97,7 @@ https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/User.class.ph
 
 **Emoji images**
 - https://github.com/abhikchakraborty/sqcrm/tree/master/themes/images/emoji-pngs
+
+**Activity feed to nudge**
+- Added the ability to send activity feed for mentioned user on entity note using `@`, the function changed 
+https://github.com/abhikchakraborty/sqcrm/blob/master/class/livefeed/LiveFeedDisplay.class.php#L90
