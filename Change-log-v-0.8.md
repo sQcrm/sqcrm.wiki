@@ -1,6 +1,6 @@
 ## Change log for V-0.8
 
-Please read carefully before upgrading sQcrm. For a fresh installation you may ignore this. 
+Please read carefully before upgrading sQcrm. For a fresh installation you may ignore all the steps but need to make sure add the cronjob or create the mysql event scheduler [here](https://github.com/abhikchakraborty/sqcrm/wiki/Change-log-v-0.8#cronjob-to-delete-the-older-queue)
 
 In this release the 2 major implementations were 
 
