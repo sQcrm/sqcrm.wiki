@@ -132,3 +132,18 @@ values (3,18,1,1),(3,18,2,1),(3,18,3,1);
 
 ### Cronjob to delete the older queue
 - https://github.com/abhikchakraborty/sqcrm/blob/master/crons/cron_delete_oldqueue.php, add this to crontab to run everyday once.
+
+This could also be done using [mysql event scheduler](https://dev.mysql.com/doc/refman/5.7/en/event-scheduler.html)
+The scheduler could be created as 
+```sql
+delimiter //
+create event if not exists clean_old_queue
+on schedule every 24 hour
+do
+begin
+ delete from `queue`
+ where 
+`queue_date` <= date_sub(curdate(),interval 2 day)
+end; //
+delimiter ;
+```
