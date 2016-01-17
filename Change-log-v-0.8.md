@@ -36,14 +36,14 @@ create table user_dashboard_widgets (
 ```
 
 ### New files which were added for this feature
-- Added the core for the widget object class/core/CRMDashboardWidget.class.php
-- Added object for Home module widget processor modules/Home/DashboardWidgetProcessor.class.php
-- Added the widget handler widgets.php
-- Added few widgets which were earlier part of home page components widgets/*
-- Changed modules/Home/index.php to use load the widgets on home page
-- Added a new style li_no_number on themes/custom-css/custom.css 
-- Changed home page view for loading the widgets view/homepage_view.php
-- Changed view/user_detail_view_toptabs.php and removed home page component options
+- Added the core for the widget object https://github.com/abhikchakraborty/sqcrm/blob/master/class/core/CRMDashboardWidget.class.php
+- Added object for Home module widget processor https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Home/DashboardWidgetProcessor.class.php
+- Added the widget handler https://github.com/abhikchakraborty/sqcrm/blob/master/widgets.php
+- Added few widgets which were earlier part of home page components https://github.com/abhikchakraborty/sqcrm/tree/master/widgets
+- Changed https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Home/index.php to use load the widgets on home page
+- Added a new style li_no_number on https://github.com/abhikchakraborty/sqcrm/blob/master/themes/custom-css/custom.css
+- Changed home page view for loading the widgets https://github.com/abhikchakraborty/sqcrm/blob/master/view/homepage_view.php
+- Changed https://github.com/abhikchakraborty/sqcrm/blob/master/view/detail_view_toptabs.php and removed home page component options
 
 ### Removed files
 - view/homepage_without_component_view.php
@@ -116,19 +116,19 @@ values (3,18,1,1),(3,18,2,1),(3,18,3,1);
 ```
 
 ### File changes for Queue module
-- Changed to close the calendar after selecting a date class/fields/fieldtypes/FieldType9.class.php
-- Added messages related to queue module js/i18n_message.js
-- Adjusted to load only the detail section without right block and note for queue entity pop-up view/detail_view_entry.php
-- Added queue add/edit/delete section for entity detail view view/detail_view_rightblock_actions.php
+- Changed to close the calendar after selecting a date https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType9.class.php
+- Added messages related to queue module https://github.com/abhikchakraborty/sqcrm/blob/master/js/i18n_message.js
+- Adjusted to load only the detail section without right block and note for queue entity pop-up https://github.com/abhikchakraborty/sqcrm/blob/master/view/detail_view_entry.php
+- Added queue add/edit/delete section for entity detail view https://github.com/abhikchakraborty/sqcrm/blob/master/view/detail_view_rightblock_actions.php
 
 ### Created the new files for Queue module
-- modules/Queue/*
-- view/queue_entry_related.php
-- view/queue_entry_view.php
-- view/queue_view.php
+- https://github.com/abhikchakraborty/sqcrm/tree/master/modules/Queue
+- https://github.com/abhikchakraborty/sqcrm/blob/master/view/queue_entry_related.php
+- https://github.com/abhikchakraborty/sqcrm/blob/master/view/queue_entry_view.php
+- https://github.com/abhikchakraborty/sqcrm/blob/master/view/queue_view.php
 
 ### Finally for both the modules the core objects were added to auto loader
-- includes/autoload.conf.inc.php
+- https://github.com/abhikchakraborty/sqcrm/blob/master/includes/autoload.conf.inc.php
 
 ### Cronjob to delete the older queue
-- crons/cron_delete_oldqueue.php, add this to crontab to run everyday once.
+- https://github.com/abhikchakraborty/sqcrm/blob/master/crons/cron_delete_oldqueue.php, add this to crontab to run everyday once.
