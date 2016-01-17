@@ -41,7 +41,7 @@ create table user_dashboard_widgets (
 - Added the widget handler https://github.com/abhikchakraborty/sqcrm/blob/master/widgets.php
 - Added few widgets which were earlier part of home page components https://github.com/abhikchakraborty/sqcrm/tree/master/widgets
 - Changed https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Home/index.php to use load the widgets on home page
-- Added a new style li_no_number on https://github.com/abhikchakraborty/sqcrm/blob/master/themes/custom-css/custom.css
+- Added a new style `li_no_number` on https://github.com/abhikchakraborty/sqcrm/blob/master/themes/custom-css/custom.css#L493
 - Changed home page view for loading the widgets https://github.com/abhikchakraborty/sqcrm/blob/master/view/homepage_view.php
 - Changed https://github.com/abhikchakraborty/sqcrm/blob/master/view/detail_view_toptabs.php and removed home page component options
 
