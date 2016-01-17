@@ -3,7 +3,9 @@
 Please read carefully before upgrading sQcrm. For a fresh installation you may ignore this. 
 
 In this release the 2 major implementations were 
+
 1. Widgets for homepage (dashboard)
+
 2. Queue module
 
 ### Widgets for homepage (dashboard)
