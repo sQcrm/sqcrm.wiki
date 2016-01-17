@@ -112,3 +112,21 @@ values (2,18,1,1),(2,18,2,1),(2,18,3,1);
 insert into profile_standard_permission_rel (idprofile,idmodule,idstandard_permission,permission_flag)
 values (3,18,1,1),(3,18,2,1),(3,18,3,1);
 ```
+
+### File changes for Queue module
+- Changed to close the calendar after selecting a date class/fields/fieldtypes/FieldType9.class.php
+- Added messages related to queue module js/i18n_message.js
+- Adjusted to load only the detail section without right block and note for queue entity pop-up view/detail_view_entry.php
+- Added queue add/edit/delete section for entity detail view view/detail_view_rightblock_actions.php
+
+### Created the new files for Queue module
+- modules/Queue/*
+- view/queue_entry_related.php
+- view/queue_entry_view.php
+- view/queue_view.php
+
+### Finally for both the modules the core objects were added to auto loader
+- includes/autoload.conf.inc.php
+
+### Cronjob to delete the older queue
+- crons/cron_delete_oldqueue.php, add this to crontab to run everyday once.
