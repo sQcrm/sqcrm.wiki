@@ -14,15 +14,15 @@ In this release we have the following major changes and implementations are
 ### Upgrading Javascript/Jquery/Bootstrap plugins
 The upgrade was done mostly on the Jquery plugins used for Bootstrap related elements like modal etc.
 The file changed are
-- https://github.com/abhikchakraborty/sqcrm/blob/master/themes/bootstrap/js/bootstrap.js
+- https://github.com/sQcrm/sqcrm/blob/master/themes/bootstrap/js/bootstrap.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/themes/bootstrap/js/bootstrap.min.js
+- https://github.com/sQcrm/sqcrm/blob/master/themes/bootstrap/js/bootstrap.min.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/themes/bootstrap/js/bootstrap-alert.js
+- https://github.com/sQcrm/sqcrm/blob/master/themes/bootstrap/js/bootstrap-alert.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/themes/bootstrap/js/bootstrap-modal.js
+- https://github.com/sQcrm/sqcrm/blob/master/themes/bootstrap/js/bootstrap-modal.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/includes/bootstrap.footer.inc.php
+- https://github.com/sQcrm/sqcrm/blob/master/includes/bootstrap.footer.inc.php
 
 We removed the following plugin
 - themes/bootstrap/js/bootstrap-dropdown.js
@@ -40,34 +40,34 @@ values
 update module_datashare_rel set permission_flag = 5 where idmodule = 18 ;
 ```
 The file changes are as
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/core/CRMActionPermission.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/core/CRMActionPermission.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType15.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType15.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Queue/Queue.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/modules/Queue/Queue.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/popups/change_assignedto_modal.php
+- https://github.com/sQcrm/sqcrm/blob/master/popups/change_assignedto_modal.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/add_view_form_fields.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/add_view_form_fields.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/edit_view_form_fields.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/edit_view_form_fields.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/queue_entry_related.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/queue_entry_related.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/queue_view.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/queue_view.php
 
 ### Allow users other than admin to change their own profile image
 Currently in sQcrm only admin user can change the user information from the setting page. We want to provide some leverage for the users other than admin to be able to change some basic information. In this release we have added the feature where non admin user can change their profile image.
 The file changed are
-- https://github.com/abhikchakraborty/sqcrm/blob/master/includes/pagetop.inc.php
+- https://github.com/sQcrm/sqcrm/blob/master/includes/pagetop.inc.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/js/common.js
+- https://github.com/sQcrm/sqcrm/blob/master/js/common.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/js/i18n_message.js
+- https://github.com/sQcrm/sqcrm/blob/master/js/i18n_message.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/User.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/modules/User/User.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/popup_modal.php
+- https://github.com/sQcrm/sqcrm/blob/master/popup_modal.php
 
 
 ### Bug fixes and miscellaneous changes
@@ -78,67 +78,67 @@ Also the bootstrap upgrade fixed the modal pop-up fade in effect, however some o
 
 For this there were a lot of file got changed and here are the list
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType102.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType102.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType11.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType11.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType130.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType130.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType131.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType131.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType132.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType132.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType133.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType133.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType141.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType141.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType142.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType142.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType143.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType143.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType160.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType160.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType166.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType166.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType170.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType170.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType180.class.php
+- https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType180.class.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Settings/group_list.php
+- https://github.com/sQcrm/sqcrm/blob/master/modules/Settings/group_list.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Settings/profile_details.php
+- https://github.com/sQcrm/sqcrm/blob/master/modules/Settings/profile_details.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Settings/profile_list.php
+- https://github.com/sQcrm/sqcrm/blob/master/modules/Settings/profile_list.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/js/lineitem.js
+- https://github.com/sQcrm/sqcrm/blob/master/js/lineitem.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/add_view_line_items.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/add_view_line_items.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/customfield_view.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/customfield_view.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/edit_view_line_items.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/edit_view_line_items.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/import_step2_view.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/import_step2_view.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/listview.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/listview.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/related_listview_entry.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/related_listview_entry.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/reportlist_view.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/reportlist_view.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/tax_settings_view.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/tax_settings_view.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/js/i18n_message.js
+- https://github.com/sQcrm/sqcrm/blob/master/js/i18n_message.js
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/message.php
+- https://github.com/sQcrm/sqcrm/blob/master/message.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Settings/index.php
+- https://github.com/sQcrm/sqcrm/blob/master/modules/Settings/index.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/login.php
+- https://github.com/sQcrm/sqcrm/blob/master/modules/User/login.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/popups/convert_lead_modal.php
+- https://github.com/sQcrm/sqcrm/blob/master/popups/convert_lead_modal.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/queue_entry_related.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/queue_entry_related.php
 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/queue_view.php
+- https://github.com/sQcrm/sqcrm/blob/master/view/queue_view.php
 
