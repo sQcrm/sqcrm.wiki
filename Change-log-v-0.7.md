@@ -56,48 +56,48 @@ This is now changed and it will load the entire note.
 The file changes/additions are as
 
 **Changed the function `get_js_form_validation()` to support alphanumeric validation rule for form add/edit**
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/CRMFields.class.php#L118
+- https://github.com/sQcrm/sqcrm/tree/master/class/fields/CRMFields.class.php#L118
 
 **Added 3 new jquery plugins**
-- https://github.com/abhikchakraborty/sqcrm/blob/master/js/jquery/plugins/autogrow.js
-- https://github.com/abhikchakraborty/sqcrm/blob/master/js/jquery/plugins/jquery.textcomplete.js
-- https://github.com/abhikchakraborty/sqcrm/blob/master/js/jquery/plugins/emoji.js
+- https://github.com/sQcrm/sqcrm/tree/master/js/jquery/plugins/autogrow.js
+- https://github.com/sQcrm/sqcrm/tree/master/js/jquery/plugins/jquery.textcomplete.js
+- https://github.com/sQcrm/sqcrm/tree/master/js/jquery/plugins/emoji.js
 
 **Included the new jquery plugins on jquery header**
-- https://github.com/abhikchakraborty/sqcrm/blob/master/includes/jquery.header.inc.php
+- https://github.com/sQcrm/sqcrm/tree/master/includes/jquery.header.inc.php
 
 **Added new field type 200**
-- https://github.com/abhikchakraborty/sqcrm/blob/master/class/fields/fieldtypes/FieldType200.class.php
+- https://github.com/sQcrm/sqcrm/tree/master/class/fields/fieldtypes/FieldType200.class.php
 
 **Changed User class**
-- Added a new method `get_active_users()` https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/User.class.php#L98
+- Added a new method `get_active_users()` https://github.com/sQcrm/sqcrm/tree/master/modules/User/User.class.php#L98
 - Modified the method `eventAddRecord()` and `eventEditRecord` to fix a small bug
-https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/User.class.php#L118
-https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/User.class.php#L174
+https://github.com/sQcrm/sqcrm/tree/master/modules/User/User.class.php#L118
+https://github.com/sQcrm/sqcrm/tree/master/modules/User/User.class.php#L174
 - Modified `set_user_crm_privileges()` to allow multiple profiles associated with an user tole.
-https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/User.class.php#L354
+https://github.com/sQcrm/sqcrm/tree/master/modules/User/User.class.php#L354
 
 **Changed the Note class**
-- Almost all the methods got changed and in addition some new methods are added, hence its better to upgrade to the newer one https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Notes/Notes.class.php
+- Almost all the methods got changed and in addition some new methods are added, hence its better to upgrade to the newer one https://github.com/sQcrm/sqcrm/tree/master/modules/Notes/Notes.class.php
 
 **Changed the Note view file**
-- The changes were done to support multiple things and deprecate few as mentioned earlier, its better to upgrade to the newer one https://github.com/abhikchakraborty/sqcrm/blob/master/view/detail_view_notes.php
+- The changes were done to support multiple things and deprecate few as mentioned earlier, its better to upgrade to the newer one https://github.com/sQcrm/sqcrm/tree/master/view/detail_view_notes.php
 
 **add.php and edit.php on User module**
 - added the support for alphanumeric and underscore jquery validator rule 
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/add.php#L95
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/User/edit.php#L107
+- https://github.com/sQcrm/sqcrm/tree/master/modules/User/add.php#L95
+- https://github.com/sQcrm/sqcrm/tree/master/modules/User/edit.php#L107
 
 **Added a random string as param for ajax call for loading home page calendar to avoid showing data from cache even if a new record is added**
-- https://github.com/abhikchakraborty/sqcrm/blob/master/view/homepage_calls_and_events.php
+- https://github.com/sQcrm/sqcrm/tree/master/view/homepage_calls_and_events.php
 
 **Small bug fix on role add/edit**
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Settings/roles_add.php
-- https://github.com/abhikchakraborty/sqcrm/blob/master/modules/Settings/roles_edit.php
+- https://github.com/sQcrm/sqcrm/tree/master/modules/Settings/roles_add.php
+- https://github.com/sQcrm/sqcrm/tree/master/modules/Settings/roles_edit.php
 
 **Emoji images**
-- https://github.com/abhikchakraborty/sqcrm/tree/master/themes/images/emoji-pngs
+- https://github.com/sQcrm/sqcrm/tree/master/themes/images/emoji-pngs
 
 **Activity feed to nudge**
 - Added the ability to send activity feed for mentioned user on entity note using `@`, the function changed 
-https://github.com/abhikchakraborty/sqcrm/blob/master/class/livefeed/LiveFeedDisplay.class.php#L90
+https://github.com/sQcrm/sqcrm/tree/master/class/livefeed/LiveFeedDisplay.class.php#L90
