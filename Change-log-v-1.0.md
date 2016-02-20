@@ -28,6 +28,8 @@ The file changed are
 ### Full Contact Plugin
 This is a plugin which could be activated if needed. Now the plugin would need an API key from [FullContact API](https://www.fullcontact.com/developer/)
 
+In sQcrm this plugin will let us know the Contact and Organization's social information.
+
 You can place the api key directly on https://github.com/sQcrm/sqcrm/blob/master/plugins/FullContact/FullContact.class.php#L15
 
 However we would suggest to create a file called `config.json` and place it under https://github.com/sQcrm/sqcrm/tree/master/plugins/FullContact
