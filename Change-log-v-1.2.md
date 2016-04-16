@@ -89,7 +89,7 @@ https://github.com/sQcrm/sqcrm/blob/master/dbconn.php
 - Fixed a small css issue for the checkbox 
 https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType3.class.php
 
--Added a function `generate_random_string()` to generate the random string
+- Added a function `generate_random_string()` to generate the random string
 https://github.com/sQcrm/sqcrm/blob/master/class/utils/CommonUtils.class.php#L287
 
 - Added the `cpanl url` as constant
@@ -108,4 +108,16 @@ https://github.com/sQcrm/sqcrm/blob/master/view/detail_view_rightblock_actions.p
 https://github.com/sQcrm/sqcrm/blob/master/themes/images/customer.png
 
 - Included plugins/js/i18n_message.js for the JS messages
+https://github.com/sQcrm/sqcrm/blob/master/plugins/js/i18n_message.js
 
+- Added `field type 141` for data display
+https://github.com/sQcrm/sqcrm/blob/master/class/fields/CRMFields.class.php
+
+- Removed the persistant object for setting and use the new instance 
+https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType30.class.php
+
+- Change the query to load the notes added from customer portal
+https://github.com/sQcrm/sqcrm/blob/master/modules/Notes/Notes.class.php
+
+**And finally the customer portal**
+https://github.com/sQcrm/sqcrm/blob/master/cpanel
