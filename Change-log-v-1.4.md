@@ -76,3 +76,6 @@ Added the css class name `listdata_action` for the `datadisplay-outer` for butto
 
 - https://github.com/sQcrm/sqcrm/tree/master/plugins/ListviewAction/
 A demo plugin for the list view action plugin
+
+Checkout the documentation page for the step by step process to create plugin
+http://www.sqcrm.com/documentation/plugins.html
