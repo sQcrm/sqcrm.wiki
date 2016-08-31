@@ -8,3 +8,4 @@ As this needed to change the code base to a large extent we would recommend to d
 
 This release also makes sQcrm one of its kind and its now mostly responsive. Other than very few sections like reports and some settings rest all sections are now responsive. We will work more on it to make it more user friendly and seamless experience on devices.
 
+A copy of the older version could be found here https://github.com/sQcrm/sqcrm/tree/sqcrm-old
