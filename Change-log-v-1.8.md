@@ -27,10 +27,10 @@ https://github.com/sQcrm/sqcrm/blob/master/plugins/FullContact/FullContact.class
 https://github.com/sQcrm/sqcrm/blob/master/.gitignore
 - Added the new file for ignore list of GIT
 
-class/phpdotenv/
+https://github.com/sQcrm/sqcrm/blob/master/class/phpdotenv/
 - PHP library to lead the `.env` file
 
-env.sample
+https://github.com/sQcrm/sqcrm/blob/master/env.sample
 - env sample file needed for the application
 
 
@@ -63,5 +63,4 @@ https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType30.c
 
 https://github.com/sQcrm/sqcrm/blob/master/class/fields/fieldtypes/FieldType8.class.php
 - Fixed the formatting part.
-
 
